@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SonicSpec | Custom Car Audio Blueprints & Consulting</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        obsidian: '#09090B',
+                        carbon: '#121216',
+                        steel: '#1C1C22',
+                        cyanGlow: '#06B6D4',
+                        amberPulse: '#F59E0B',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-obsidian text-zinc-100 font-sans antialiased selection:bg-cyan-500 selection:text-obsidian overflow-x-hidden">
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-obsidian/85 backdrop-blur-md border-b border-zinc-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2.5 group">
+                <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-cyan-500 to-blue-600 flex items-center justify-center shadow-lg shadow-cyan-500/20 group-hover:shadow-cyan-500/40 transition-all">
+                    <i class="fa-solid fa-wave-square text-obsidian text-lg"></i>
+                </div>
+                <span class="font-extrabold text-xl tracking-tight text-white">
+                    SONIC<span class="text-cyan-400">SPEC</span>
+                </span>
+            </a>
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-zinc-400">
+                <a href="#how-it-works" class="hover:text-cyan-400 transition-colors">How It Works</a>
+                <a href="#pricing" class="hover:text-cyan-400 transition-colors">Blueprints</a>
+                <a href="#intake-form" class="hover:text-cyan-400 transition-colors">Start Build</a>
+            </nav>
+            <!-- CTA Button -->
+            <a href="#intake-form" class="px-4 py-2 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-obsidian font-bold text-sm transition-all shadow-md shadow-cyan-500/20">
+                Get Blueprint
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-16 pb-20 sm:pt-24 sm:pb-28 overflow-hidden">
+        <!-- Subtle Background Glow Effects -->
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-4xl h-80 bg-cyan-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+        <div class="absolute bottom-0 right-10 w-72 h-72 bg-amber-500/10 blur-[100px] rounded-full pointer-events-none"></div>
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <!-- Trust / Niche Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs font-medium text-cyan-400 mb-6">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                <span>Zero Guesswork • Vehicle-Specific System Engineering</span>
+            </div>
+            <!-- Main Headline -->
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white max-w-4xl mx-auto leading-[1.12]">
+                Stop Guessing on Gear. Get a <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-cyan-300 to-amber-400">Custom Car Audio Blueprint</span> Built for Your Ride.
+            </h1>
+            <!-- Subheadline -->
+            <p class="mt-6 text-base sm:text-lg text-zinc-400 max-w-2xl mx-auto leading-relaxed">
+                Don't waste hundreds on mismatched amps, choking sub boxes, or blown coils. We deliver custom parts lists, impedance-matched wiring diagrams, ported/sealed enclosure cut-sheets, and exact amp tuning specs tailored to your exact vehicle and budget.
+            </p>
+            <!-- Hero Action Buttons -->
+            <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#intake-form" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-obsidian font-bold text-base transition-all shadow-lg shadow-cyan-500/25 flex items-center justify-center gap-2">
+                    <span>Design My System</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </a>
+                <a href="#pricing" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-steel hover:bg-zinc-800 border border-zinc-700/80 text-white font-semibold text-base transition-all flex items-center justify-center gap-2">
+                    <span>Compare Packages</span>
+                </a>
+            </div>
+            <!-- Quick Feature Highlights -->
+            <div class="mt-14 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto pt-8 border-t border-zinc-800/80">
+                <div class="flex flex-col items-center p-3">
+                    <i class="fa-solid fa-list-check text-cyan-400 text-xl mb-2"></i>
+                    <span class="text-sm font-semibold text-zinc-200">Curated Parts Lists</span>
+                    <span class="text-xs text-zinc-500 mt-0.5">Matched to your budget</span>
+                </div>
+                <div class="flex flex-col items-center p-3">
+                    <i class="fa-solid fa-diagram-project text-amber-400 text-xl mb-2"></i>
+                    <span class="text-sm font-semibold text-zinc-200">Wiring & Ohm Loads</span>
+                    <span class="text-xs text-zinc-500 mt-0.5">Safe gauge & fuse specs</span>
+                </div>
+                <div class="flex flex-col items-center p-3">
+                    <i class="fa-solid fa-cube text-cyan-400 text-xl mb-2"></i>
+                    <span class="text-sm font-semibold text-zinc-200">Custom Box Specs</span>
+                    <span class="text-xs text-zinc-500 mt-0.5">Net volume & port tuning</span>
+                </div>
+                <div class="flex flex-col items-center p-3">
+                    <i class="fa-solid fa-sliders text-amber-400 text-xl mb-2"></i>
+                    <span class="text-sm font-semibold text-zinc-200">Amp Gain & DSP</span>
+                    <span class="text-xs text-zinc-500 mt-0.5">Crossover & voltage targets</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3-Step How It Works Section -->
+    <section id="how-it-works" class="py-16 sm:py-24 bg-carbon border-y border-zinc-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-mono uppercase tracking-widest text-amber-400 font-semibold">Streamlined Process</span>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-white">How Your Blueprint Gets Built</h2>
+                <p class="mt-3 text-zinc-400 text-sm sm:text-base">From stock factory audio to a dialed-in custom setup in three simple steps.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Step 1 -->
+                <div class="relative bg-steel/60 border border-zinc-800 rounded-2xl p-6 sm:p-8 hover:border-cyan-500/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 font-mono font-bold text-lg flex items-center justify-center mb-5">
+                        01
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Submit Your Vehicle & Goals</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        Fill out the intake sheet below with your car's Year/Make/Model, head unit setup, music genres, SQ vs. SPL preference, and total hardware budget.
+                    </p>
+                </div>
+                <!-- Step 2 -->
+                <div class="relative bg-steel/60 border border-zinc-800 rounded-2xl p-6 sm:p-8 hover:border-amber-500/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-400 font-mono font-bold text-lg flex items-center justify-center mb-5">
+                        02
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">We Engineer Your Spec Sheet</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        We match RMS power ratings, verify alternator headroom, calculate final voice-coil impedance, and design an enclosure tuned to your trunk space.
+                    </p>
+                </div>
+                <!-- Step 3 -->
+                <div class="relative bg-steel/60 border border-zinc-800 rounded-2xl p-6 sm:p-8 hover:border-cyan-500/40 transition-all">
+                    <div class="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 font-mono font-bold text-lg flex items-center justify-center mb-5">
+                        03
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2">Buy, Wire & Tune With Confidence</h3>
+                    <p class="text-zinc-400 text-sm leading-relaxed">
+                        Receive your clean PDF blueprint within 24 hours. Order the exact parts without second-guessing and follow the wiring and gain-setting guide.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Tiers Section -->
+    <section id="pricing" class="py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">Transparent Flat-Rate Pricing</span>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-white">Choose Your Blueprint Tier</h2>
+                <p class="mt-3 text-zinc-400 text-sm sm:text-base">Save hundreds on wrong parts and blown equipment for less than the cost of a single wiring kit.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                <!-- Tier 1: $25 Basic -->
+                <div class="bg-carbon border border-zinc-800 rounded-2xl p-7 sm:p-8 flex flex-col justify-between hover:border-zinc-700 transition-all">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-zinc-800 text-zinc-300 text-xs font-semibold">Essential</span>
+                            <span class="text-xs font-mono text-zinc-500">24-Hr Delivery</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white">Basic Parts & Wiring Blueprint</h3>
+                        <p class="mt-2 text-sm text-zinc-400">Ideal for clean daily-driver upgrades and straightforward speaker + sub builds.</p>
+                        
+                        <div class="my-6 flex items-baseline gap-1">
+                            <span class="text-4xl sm:text-5xl font-extrabold text-white">$25</span>
+                            <span class="text-zinc-500 text-sm">/ one-time</span>
+                        </div>
+                        <ul class="space-y-3.5 text-sm text-zinc-300 border-t border-zinc-800/80 pt-6">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-cyan-400 mt-1"></i>
+                                <span><strong>Complete Curated Parts List:</strong> Head unit interface/LOC, speakers, amps, and subwoofers matched to your budget.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-cyan-400 mt-1"></i>
+                                <span><strong>Impedance & Wiring Diagram:</strong> Series/parallel coil wiring instructions for optimal amp load.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-cyan-400 mt-1"></i>
+                                <span><strong>Power & Ground Sizing:</strong> Exact OFC wire gauge, ANL fuse ratings, and distribution block guide.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-cyan-400 mt-1"></i>
+                                <span><strong>Vehicle Fitment Check:</strong> Speaker sizes, mounting depth notes, and dash kit/harness adapters.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectPackage('Basic Blueprint ($25)')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-steel hover:bg-zinc-700 border border-zinc-700 text-white font-bold text-sm transition-all cursor-pointer">
+                        Select Basic Blueprint ($25)
+                    </button>
+                </div>
+
+                <!-- Tier 2: $50 Pro -->
+                <div class="relative bg-gradient-to-b from-steel to-carbon border-2 border-cyan-500/70 rounded-2xl p-7 sm:p-8 flex flex-col justify-between shadow-2xl shadow-cyan-500/10">
+                    <!-- Popular Badge -->
+                    <div class="absolute -top-3.5 right-6 px-3.5 py-1 rounded-full bg-gradient-to-r from-cyan-500 to-amber-400 text-obsidian text-xs font-extrabold uppercase tracking-wider shadow-md">
+                        Most Popular
+                    </div>
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-400 border border-cyan-500/30 text-xs font-semibold">Full Custom Spec</span>
+                            <span class="text-xs font-mono text-amber-400">Priority Delivery</span>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white">Pro Blueprint + Box & Amp Tuning</h3>
+                        <p class="mt-2 text-sm text-zinc-400">Built for maximum bass output, crystal-clear staging, and custom enclosure fabrication.</p>
+                        
+                        <div class="my-6 flex items-baseline gap-1">
+                            <span class="text-4xl sm:text-5xl font-extrabold text-white">$50</span>
+                            <span class="text-zinc-500 text-sm">/ one-time</span>
+                        </div>
+                        <ul class="space-y-3.5 text-sm text-zinc-200 border-t border-zinc-800 pt-6">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                                <span><strong>Everything in the $25 Basic Blueprint</strong> (Parts list, wiring diagram, power/fuse specs).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                                <span><strong>Custom Subwoofer Enclosure Specs:</strong> Exact net cubic feet, port area, port length, and Hz tuning frequency tailored to your trunk/cabin.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                                <span><strong>Amp Gain & Crossover Sheet:</strong> Target AC voltage (DMM method), LPF/HPF frequencies, subsonic filter, and bass boost rules.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                                <span><strong>Electrical Headroom Audit:</strong> Big 3 upgrade checklist, AGM/Lithium battery advice, and alternator load calculation.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <button type="button" onclick="selectPackage('Pro Blueprint ($50)')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-cyan-500 hover:bg-cyan-400 text-obsidian font-extrabold text-sm transition-all shadow-lg shadow-cyan-500/20 cursor-pointer">
+                        Select Pro Blueprint ($50)
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Intake Form & Live Preview Section -->
+    <section id="intake-form" class="py-16 sm:py-24 bg-carbon border-t border-zinc-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-mono uppercase tracking-widest text-cyan-400 font-semibold">System Intake Sheet</span>
+                <h2 class="mt-2 text-3xl sm:text-4xl font-bold text-white">Configure Your Build Specs</h2>
+                <p class="mt-3 text-zinc-400 text-sm sm:text-base">Complete your vehicle and audio details below. Watch your live build spec update in real time before submitting.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <!-- Left Column: Interactive Form (7 cols) -->
+                <div class="lg:col-span-7 bg-obsidian border border-zinc-800 rounded-2xl p-6 sm:p-8 shadow-xl">
+                    <form id="audioIntakeForm" class="space-y-6">
+                        <!-- Package Selection -->
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">1. Select Blueprint Package *</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <label class="relative cursor-pointer">
+                                    <input type="radio" name="packageTier" value="Basic Blueprint ($25)" class="peer sr-only" checked>
+                                    <div class="p-3.5 rounded-xl bg-steel/60 border border-zinc-800 peer-checked:border-cyan-500 peer-checked:bg-cyan-500/10 transition-all">
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-bold text-sm text-white">Basic Blueprint</span>
+                                            <span class="font-mono font-bold text-cyan-400">$25</span>
+                                        </div>
+                                        <p class="text-xs text-zinc-400 mt-1">Parts list + wiring & fuse guide</p>
+                                    </div>
+                                </label>
+                                <label class="relative cursor-pointer">
+                                    <input type="radio" name="packageTier" value="Pro Blueprint ($50)" class="peer sr-only">
+                                    <div class="p-3.5 rounded-xl bg-steel/60 border border-zinc-800 peer-checked:border-amber-400 peer-checked:bg-amber-500/10 transition-all">
+                                        <div class="flex items-center justify-between">
+                                            <span class="font-bold text-sm text-white">Pro Blueprint</span>
+                                            <span class="font-mono font-bold text-amber-400">$50</span>
+                                        </div>
+                                        <p class="text-xs text-zinc-400 mt-1">Includes custom box & amp tuning</p>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Contact Info -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="clientName" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">2. Full Name *</label>
+                                <input type="text" id="clientName" name="fullName" required placeholder="e.g. Marcus Vance"
+                                    class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                            </div>
+                            <div>
+                                <label for="clientContact" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">Email Address (For PDF Delivery) *</label>
+                                <input type="email" id="clientContact" name="email" required placeholder="you@example.com"
+                                    class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                            </div>
+                        </div>
+
+                        <!-- Vehicle Info -->
+                        <div>
+                            <label for="vehicleDetails" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">3. Vehicle Year / Make / Model / Trim *</label>
+                            <input type="text" id="vehicleDetails" name="vehicle" required placeholder="e.g. 2018 Honda Accord Sport (Non-Bose) or 2015 Ford F-150 SuperCrew"
+                                class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                        </div>
+
+                        <!-- Existing Equipment & Total Budget -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="existingGear" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">4. Existing Equipment *</label>
+                                <input type="text" id="existingGear" name="existingGear" required placeholder="e.g. 100% Factory, or Pioneer HU + 12&quot; sub"
+                                    class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                            </div>
+                            <div>
+                                <label for="totalBudget" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">5. Total Hardware Budget *</label>
+                                <input type="text" id="totalBudget" name="budget" required placeholder="e.g. $800 total (excluding install)"
+                                    class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                            </div>
+                        </div>
+
+                        <!-- Sound Goals (SQL vs SPL vs Balanced) -->
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">6. Sound & Bass Goal *</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="bassGoal" value="SQL (Sound Quality & Tight Bass)" class="peer sr-only">
+                                    <div class="p-3 rounded-xl bg-steel/60 border border-zinc-800 peer-checked:border-cyan-400 peer-checked:bg-cyan-500/10 text-center transition-all">
+                                        <div class="font-bold text-xs text-white">SQL (Sound Quality)</div>
+                                        <div class="text-[11px] text-zinc-400 mt-0.5">Tight, accurate, crisp</div>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="bassGoal" value="Daily Balanced (Loud + Clean)" class="peer sr-only" checked>
+                                    <div class="p-3 rounded-xl bg-steel/60 border border-zinc-800 peer-checked:border-cyan-400 peer-checked:bg-cyan-500/10 text-center transition-all">
+                                        <div class="font-bold text-xs text-white">Daily Balanced</div>
+                                        <div class="text-[11px] text-zinc-400 mt-0.5">Loud & clean everyday</div>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="bassGoal" value="SPL (Maximum Loudness & Low-End Flex)" class="peer sr-only">
+                                    <div class="p-3 rounded-xl bg-steel/60 border border-zinc-800 peer-checked:border-amber-400 peer-checked:bg-amber-500/10 text-center transition-all">
+                                        <div class="font-bold text-xs text-white">SPL (Loudness)</div>
+                                        <div class="text-[11px] text-zinc-400 mt-0.5">Heavy lows & ported output</div>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Music Genres -->
+                        <div>
+                            <label for="musicGenres" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">7. Primary Music Genres *</label>
+                            <input type="text" id="musicGenres" name="musicGenres" required placeholder="e.g. Hip-Hop, Trap, EDM, Rock, Country, Rebassed"
+                                class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                        </div>
+
+                        <!-- Electrical & Max Trunk/Cargo Dimensions -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="electricalStatus" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">8. Alternator / Electrical Info</label>
+                                <select id="electricalStatus" name="electricalStatus" class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                                    <option value="100% Stock Alternator & Battery">100% Stock Alternator & Battery</option>
+                                    <option value="Big 3 Upgrade Done">Big 3 Upgrade Done</option>
+                                    <option value="Second Battery / Upgraded AGM">Second Battery / Upgraded AGM</option>
+                                    <option value="High-Output Alternator + Second Battery">High-Output Alternator + Second Battery</option>
+                                    <option value="Willing to Upgrade Electrical if Needed">Willing to Upgrade Electrical if Needed</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="spaceNotes" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">9. Max Cargo / Trunk Dimensions</label>
+                                <input type="text" id="spaceNotes" name="cargoDimensions" placeholder="e.g. 34&quot; W x 16&quot; H x 18&quot; D or Under rear seat"
+                                    class="w-full px-4 py-3 rounded-xl bg-steel border border-zinc-700/80 text-white placeholder-zinc-500 text-sm focus:outline-none focus:border-cyan-500 transition-colors">
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" id="submitOrderBtn" class="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-cyan-500 to-cyan-400 hover:from-cyan-400 hover:to-amber-400 text-obsidian font-extrabold text-base tracking-wide transition-all shadow-lg shadow-cyan-500/20 flex items-center justify-center gap-2 cursor-pointer">
+                            <i class="fa-solid fa-lock"></i>
+                            <span id="submitBtnLabel">Submit & Proceed to Payment</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right Column: Live Summary Preview Card (5 cols) -->
+                <div class="lg:col-span-5 lg:sticky lg:top-24 space-y-6">
+                    <div class="bg-obsidian border border-zinc-800 rounded-2xl p-6 shadow-xl">
+                        <div class="flex items-center justify-between pb-4 border-b border-zinc-800">
+                            <div class="flex items-center gap-2">
+                                <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span>
+                                <h3 class="font-mono text-xs uppercase tracking-widest text-zinc-300 font-bold">Live Spec Sheet Preview</h3>
+                            </div>
+                            <span id="previewBadge" class="px-2.5 py-0.5 rounded bg-cyan-500/15 text-cyan-400 font-mono text-xs font-bold">$25 Basic</span>
+                        </div>
+                        <div class="mt-5 space-y-3.5 text-sm">
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">CLIENT:</span>
+                                <span id="prevName" class="text-zinc-200 font-medium text-right truncate">Not entered yet</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">DELIVERY EMAIL:</span>
+                                <span id="prevEmail" class="text-zinc-300 text-right truncate">Not entered yet</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">VEHICLE:</span>
+                                <span id="prevVehicle" class="text-cyan-400 font-semibold text-right">Pending vehicle info...</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">EXISTING GEAR:</span>
+                                <span id="prevExistingGear" class="text-zinc-300 text-right">Not specified</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">BUDGET:</span>
+                                <span id="prevBudget" class="text-amber-400 font-mono font-bold text-right">Not specified</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">TARGET GOAL:</span>
+                                <span id="prevGoal" class="text-zinc-200 text-right">Daily Balanced (Loud + Clean)</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">GENRES:</span>
+                                <span id="prevGenres" class="text-zinc-300 text-right">Not specified</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">ELECTRICAL:</span>
+                                <span id="prevElectrical" class="text-zinc-300 text-right">100% Stock Alternator & Battery</span>
+                            </div>
+                            <div class="flex justify-between gap-4">
+                                <span class="text-zinc-500 font-mono text-xs">MAX CARGO DIM:</span>
+                                <span id="prevSpace" class="text-zinc-400 text-right">Standard / No constraints</span>
+                            </div>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-zinc-800/80 flex items-center justify-between text-xs text-zinc-500">
+                            <span><i class="fa-solid fa-shield-halved text-cyan-400 mr-1.5"></i>100% Custom Engineered</span>
+                            <span>Turnaround: &lt; 24 hrs</span>
+                        </div>
+                    </div>
+
+                    <!-- Owner Note / Guarantee Box -->
+                    <div class="bg-steel/40 border border-zinc-800/80 rounded-2xl p-5 text-xs text-zinc-400 leading-relaxed">
+                        <div class="font-bold text-zinc-200 mb-1 flex items-center gap-2">
+                            <i class="fa-solid fa-circle-info text-cyan-400"></i>
+                            <span>What happens after you submit?</span>
+                        </div>
+                        Your vehicle specs are sent directly to our engineering desk. You'll immediately see your payment link to complete checkout, and your custom PDF blueprint will be delivered to your email within 24 hours.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-obsidian border-t border-zinc-900 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-zinc-500">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-wave-square text-cyan-400"></i>
+                <span class="font-bold text-zinc-300">SONICSPEC AUDIO CONSULTING</span>
+            </div>
+            <p>Custom Car Audio System Engineering • Parts Lists • Box Specs • Amp Tuning</p>
+            <div class="flex items-center gap-4">
+                <span>&copy; 2026 SonicSpec. All rights reserved.</span>
+                <button type="button" onclick="openOwnerModal()" class="text-zinc-700 hover:text-zinc-400 transition-colors font-mono text-[11px] cursor-pointer" title="Owner AI Prompt Generator">
+                    <i class="fa-solid fa-terminal mr-1"></i>Owner Mode
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Customer Order Confirmation & Payment Modal -->
+    <div id="confirmationModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+        <div class="bg-carbon border border-zinc-700 rounded-2xl max-w-xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <!-- Close Button -->
+            <button type="button" onclick="closeModal('confirmationModal')" class="absolute top-5 right-5 w-9 h-9 rounded-lg bg-steel hover:bg-zinc-700 text-zinc-400 hover:text-white flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <!-- Success Header -->
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-11 h-11 rounded-full bg-cyan-500/20 border border-cyan-500/40 text-cyan-400 flex items-center justify-center text-xl shrink-0">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-white">Specs Received! Complete Payment</h3>
+                    <p id="submissionStatusText" class="text-xs sm:text-sm text-zinc-400">Your vehicle specs have been queued for engineering.</p>
+                </div>
+            </div>
+            <!-- Payment Action Card -->
+            <div class="mt-5 p-5 rounded-xl bg-gradient-to-br from-steel to-obsidian border border-cyan-500/40">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-mono uppercase tracking-wider text-zinc-400">Selected Package</span>
+                    <span id="modalPackageLabel" class="font-mono font-bold text-cyan-400 text-sm">Basic Blueprint ($25)</span>
+                </div>
+                <p class="text-xs text-zinc-400 mb-4 leading-relaxed">
+                    Click below to complete your flat-rate payment. Please include your name or email in the payment note so we can match it to your build sheet right away.
+                </p>
+                <a id="payNowLink" href="#" target="_blank" rel="noopener noreferrer"
+                    class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-cyan-500 to-amber-400 hover:opacity-95 text-obsidian font-extrabold text-base transition-all shadow-lg shadow-cyan-500/20 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <span id="payNowBtnText">Pay $25 Now</span>
+                    <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                </a>
+                <p id="paymentPlaceholderNotice" class="hidden mt-2.5 text-[11px] text-amber-400/90 text-center font-mono">
+                    [Demo Mode: Owner hasn't set a live payment URL in config yet]
+                </p>
+            </div>
+            <!-- Backup Order Summary Box -->
+            <div class="mt-5">
+                <div class="flex items-center justify-between mb-2">
+                    <span class="text-xs font-mono uppercase tracking-wider text-zinc-400 font-semibold">
+                        Your Order Summary (Backup Copy)
+                    </span>
+                    <button type="button" onclick="copyCustomerSummary()" class="px-3 py-1 rounded-lg bg-steel hover:bg-zinc-700 border border-zinc-700 text-zinc-200 font-semibold text-xs transition-all flex items-center gap-1.5 cursor-pointer">
+                        <i class="fa-regular fa-copy"></i>
+                        <span id="copySummaryBtnText">Copy Order Summary</span>
+                    </button>
+                </div>
+                <textarea id="customerOrderSummary" readonly rows="8"
+                    class="w-full p-3.5 rounded-xl bg-obsidian border border-zinc-800 text-zinc-300 font-mono text-xs leading-relaxed focus:outline-none"></textarea>
+            </div>
+            <!-- Modal Footer -->
+            <div class="mt-5 flex items-center justify-between pt-4 border-t border-zinc-800">
+                <span id="copySummaryFeedback" class="text-xs text-cyan-400 font-medium hidden">
+                    <i class="fa-solid fa-circle-check mr-1"></i> Order summary copied to clipboard!
+                </span>
+                <button type="button" onclick="closeModal('confirmationModal')" class="ml-auto px-5 py-2 rounded-xl bg-steel hover:bg-zinc-700 text-white font-semibold text-sm transition-colors cursor-pointer">
+                    Close
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Owner Mode Modal (AI Prompt Generator) -->
+    <div id="ownerModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-sm">
+        <div class="bg-carbon border border-amber-500/40 rounded-2xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative max-h-[90vh] overflow-y-auto">
+            <button type="button" onclick="closeModal('ownerModal')" class="absolute top-5 right-5 w-9 h-9 rounded-lg bg-steel hover:bg-zinc-700 text-zinc-400 hover:text-white flex items-center justify-center transition-colors cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="flex items-center gap-3 mb-4">
+                <div class="w-10 h-10 rounded-xl bg-amber-500/15 border border-amber-500/40 text-amber-400 flex items-center justify-center text-lg">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold text-white">Owner Mode: AI Prompt Generator</h3>
+                    <p class="text-xs text-zinc-400">Paste a customer's emailed order specs below to generate your copy-paste Gemini prompt.</p>
+                </div>
+            </div>
+            <div class="space-y-4 mt-4">
+                <div>
+                    <label for="ownerRawSpecsInput" class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-1.5">
+                        1. Paste Customer Email / Order Summary Here
+                    </label>
+                    <textarea id="ownerRawSpecsInput" rows="6" placeholder="Paste the customer's submitted Formspree email or order summary here..."
+                        class="w-full p-3.5 rounded-xl bg-obsidian border border-zinc-700 text-zinc-200 font-mono text-xs leading-relaxed focus:outline-none focus:border-amber-400"></textarea>
+                </div>
+                <div class="flex flex-wrap items-center gap-3">
+                    <button type="button" onclick="generateOwnerPrompt()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-obsidian font-extrabold text-xs uppercase tracking-wider transition-all cursor-pointer flex items-center gap-2">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        <span>Build Gemini Blueprint Prompt</span>
+                    </button>
+                    <button type="button" onclick="loadCurrentFormIntoOwner()" class="px-4 py-2.5 rounded-xl bg-steel hover:bg-zinc-700 border border-zinc-700 text-zinc-300 font-semibold text-xs transition-all cursor-pointer">
+                        Load Current Page Form
+                    </button>
+                </div>
+                <div>
+                    <div class="flex items-center justify-between mb-1.5">
+                        <label for="ownerGeneratedPrompt" class="text-xs font-mono uppercase tracking-wider text-cyan-400 font-bold">
+                            2. Ready-to-Paste AI Prompt
+                        </label>
+                        <button type="button" onclick="copyOwnerPrompt()" class="px-3.5 py-1 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-obsidian font-bold text-xs transition-all flex items-center gap-1.5 cursor-pointer">
+                            <i class="fa-regular fa-copy"></i>
+                            <span id="copyOwnerBtnText">Copy Prompt</span>
+                        </button>
+                    </div>
+                    <textarea id="ownerGeneratedPrompt" readonly rows="10"
+                        class="w-full p-3.5 rounded-xl bg-obsidian border border-zinc-800 text-zinc-200 font-mono text-xs leading-relaxed focus:outline-none"></textarea>
+                    <p id="copyOwnerFeedback" class="hidden mt-1.5 text-xs text-cyan-400 font-medium">
+                        <i class="fa-solid fa-circle-check mr-1"></i> Prompt copied! Paste into Gemini to generate the customer's blueprint.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Script -->
+    <script>
+        /* ==========================================================================
+           SETUP & PAYMENT CONFIGURATION (OWNER: BRENT)
+           ========================================================================== */
+        const SITE_CONFIG = {
+            FORMSPREE_ENDPOINT: "https://formspree.io/f/xljbykne",
+            PAYMENT_LINK_BASIC_25: "https://paypal.me/Bardesis/25",
+            PAYMENT_LINK_PRO_50: "https://paypal.me/Bardesis/50"
+        };
+
+        // Helper to select package from Pricing buttons and scroll smoothly to form
+        function selectPackage(packageValue) {
+            const radios = document.querySelectorAll('input[name="packageTier"]');
+            radios.forEach(radio => {
+                if (radio.value === packageValue) {
+                    radio.checked = true;
+                }
+            });
+            updateLivePreview();
+            document.getElementById('intake-form').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Live Preview Updater
+        function updateLivePreview() {
+            const selectedPkg = document.querySelector('input[name="packageTier"]:checked').value;
+            const clientName = document.getElementById('clientName').value.trim();
+            const clientEmail = document.getElementById('clientContact').value.trim();
+            const vehicle = document.getElementById('vehicleDetails').value.trim();
+            const existingGear = document.getElementById('existingGear').value.trim();
+            const budget = document.getElementById('totalBudget').value.trim();
+            const bassGoal = document.querySelector('input[name="bassGoal"]:checked').value;
+            const genres = document.getElementById('musicGenres').value.trim();
+            const electrical = document.getElementById('electricalStatus').value;
+            const space = document.getElementById('spaceNotes').value.trim();
+
+            // Update Badge & Submit Button Label
+            const badge = document.getElementById('previewBadge');
+            const submitLabel = document.getElementById('submitBtnLabel');
+            if (selectedPkg.includes('50')) {
+                badge.textContent = '$50 Pro Spec';
+                badge.className = 'px-2.5 py-0.5 rounded bg-amber-500/15 text-amber-400 font-mono text-xs font-bold';
+                submitLabel.textContent = 'Submit Specs & Proceed to $50 Payment';
+            } else {
+                badge.textContent = '$25 Basic';
+                badge.className = 'px-2.5 py-0.5 rounded bg-cyan-500/15 text-cyan-400 font-mono text-xs font-bold';
+                submitLabel.textContent = 'Submit Specs & Proceed to $25 Payment';
+            }
+
+            // Update Fields
+            document.getElementById('prevName').textContent = clientName || 'Not entered yet';
+            document.getElementById('prevEmail').textContent = clientEmail || 'Not entered yet';
+            document.getElementById('prevVehicle').textContent = vehicle || 'Pending vehicle info...';
+            document.getElementById('prevExistingGear').textContent = existingGear || 'Not specified';
+            document.getElementById('prevBudget').textContent = budget || 'Not specified';
+            document.getElementById('prevGoal').textContent = bassGoal;
+            document.getElementById('prevGenres').textContent = genres || 'Not specified';
+            document.getElementById('prevElectrical').textContent = electrical;
+            document.getElementById('prevSpace').textContent = space || 'Standard / No constraints';
+        }
+
+        // Attach live listeners to all form inputs
+        document.querySelectorAll('#audioIntakeForm input, #audioIntakeForm select').forEach(el => {
+            el.addEventListener('input', updateLivePreview);
+            el.addEventListener('change', updateLivePreview);
+        });
+
+        // Gather current form values as a clean object
+        function getFormValues() {
+            const selectedPkg = document.querySelector('input[name="packageTier"]:checked').value;
+            return {
+                packageTier: selectedPkg,
+                isPro: selectedPkg.includes('50'),
+                clientName: document.getElementById('clientName').value.trim(),
+                clientEmail: document.getElementById('clientContact').value.trim(),
+                vehicle: document.getElementById('vehicleDetails').value.trim(),
+                existingGear: document.getElementById('existingGear').value.trim(),
+                budget: document.getElementById('totalBudget').value.trim(),
+                bassGoal: document.querySelector('input[name="bassGoal"]:checked').value,
+                genres: document.getElementById('musicGenres').value.trim(),
+                electrical: document.getElementById('electricalStatus').value,
+                space: document.getElementById('spaceNotes').value.trim() || 'None specified'
+            };
+        }
+
+        // Format readable customer order summary
+        function buildOrderSummaryText(data) {
+            return `=== SONICSPEC ORDER SUMMARY ===
+Package Tier: ${data.packageTier}
+Client Name: ${data.clientName}
+Delivery Email: ${data.clientEmail}
+Vehicle: ${data.vehicle}
+Existing Equipment: ${data.existingGear}
+Total Hardware Budget: ${data.budget}
+Sound & Bass Goal: ${data.bassGoal}
+Primary Music Genres: ${data.genres}
+Alternator / Electrical: ${data.electrical}
+Max Cargo / Trunk Dimensions: ${data.space}`;
+        }
+
+        // Handle Real Customer Form Submission (Formspree + Payment Redirect Modal)
+        document.getElementById('audioIntakeForm').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const data = getFormValues();
+            const submitBtn = document.getElementById('submitOrderBtn');
+            const submitLabel = document.getElementById('submitBtnLabel');
+            const originalLabel = submitLabel.textContent;
+
+            submitBtn.disabled = true;
+            submitLabel.textContent = 'Sending Specs...';
+
+            const summaryText = buildOrderSummaryText(data);
+            const isFormspreeConfigured = SITE_CONFIG.FORMSPREE_ENDPOINT && !SITE_CONFIG.FORMSPREE_ENDPOINT.includes('YOUR_FORM_ID');
+            let statusMessage = "Your vehicle specs have been emailed to our engineering desk.";
+
+            if (isFormspreeConfigured) {
+                try {
+                    const response = await fetch(SITE_CONFIG.FORMSPREE_ENDPOINT, {
+                        method: 'POST',
+                        headers: {
+                            'Accept': 'application/json',
+                            'Content-Type': 'application/json'
+                        },
+                        body: JSON.stringify({
+                            _subject: `New SonicSpec Order: ${data.packageTier} - ${data.vehicle}`,
+                            packageTier: data.packageTier,
+                            fullName: data.clientName,
+                            email: data.clientEmail,
+                            vehicle: data.vehicle,
+                            existingEquipment: data.existingGear,
+                            hardwareBudget: data.budget,
+                            soundGoal: data.bassGoal,
+                            musicGenres: data.genres,
+                            electricalInfo: data.electrical,
+                            maxCargoDimensions: data.space,
+                            formattedSummary: summaryText
+                        })
+                    });
+                    if (!response.ok) {
+                        statusMessage = "Order summary generated! Please copy your summary below and include it with your payment.";
+                    }
+                } catch (err) {
+                    console.error('Formspree submission error:', err);
+                    statusMessage = "Order summary generated! Please copy your summary below and include it with your payment.";
+                }
+            } else {
+                statusMessage = "Demo Mode: Specs compiled! Once Formspree is connected, this emails directly to Brent.";
+            }
+
+            // Configure Payment Button & Modal Details
+            const payLink = data.isPro ? SITE_CONFIG.PAYMENT_LINK_PRO_50 : SITE_CONFIG.PAYMENT_LINK_BASIC_25;
+            const isPaymentConfigured = payLink && !payLink.includes('YOUR_USERNAME');
+            const payNowAnchor = document.getElementById('payNowLink');
+
+            payNowAnchor.href = isPaymentConfigured ? payLink : '#intake-form';
+            if (!isPaymentConfigured) {
+                payNowAnchor.removeAttribute('target');
+                document.getElementById('paymentPlaceholderNotice').classList.remove('hidden');
+            } else {
+                payNowAnchor.setAttribute('target', '_blank');
+                document.getElementById('paymentPlaceholderNotice').classList.add('hidden');
+            }
+
+            document.getElementById('submissionStatusText').textContent = statusMessage;
+            document.getElementById('modalPackageLabel').textContent = data.packageTier;
+            document.getElementById('payNowBtnText').textContent = data.isPro ? 'Pay $50 Now' : 'Pay $25 Now';
+            document.getElementById('customerOrderSummary').value = summaryText;
+            document.getElementById('copySummaryFeedback').classList.add('hidden');
+            document.getElementById('copySummaryBtnText').textContent = 'Copy Order Summary';
+
+            // Reset button state & show confirmation modal
+            submitBtn.disabled = false;
+            submitLabel.textContent = originalLabel;
+
+            const modal = document.getElementById('confirmationModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        });
+
+        // Copy helper using Clipboard API with reliable execCommand fallback
+        async function copyTextFromElement(textareaId, btnTextId, feedbackId, defaultBtnLabel) {
+            const textarea = document.getElementById(textareaId);
+            textarea.select();
+            textarea.setSelectionRange(0, 99999);
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(textarea.value);
+                } else {
+                    document.execCommand('copy');
+                }
+                document.getElementById(btnTextId).textContent = 'Copied!';
+                document.getElementById(feedbackId).classList.remove('hidden');
+                setTimeout(() => {
+                    document.getElementById(btnTextId).textContent = defaultBtnLabel;
+                }, 2500);
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+        }
+
+        function copyCustomerSummary() {
+            copyTextFromElement('customerOrderSummary', 'copySummaryBtnText', 'copySummaryFeedback', 'Copy Order Summary');
+        }
+
+        /* ==========================================================================
+           OWNER MODE (AI PROMPT GENERATOR) FUNCTIONS
+           ========================================================================== */
+        function openOwnerModal() {
+            document.getElementById('copyOwnerFeedback').classList.add('hidden');
+            const modal = document.getElementById('ownerModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function loadCurrentFormIntoOwner() {
+            const data = getFormValues();
+            document.getElementById('ownerRawSpecsInput').value = buildOrderSummaryText(data);
+            generateOwnerPrompt();
+        }
+
+        function generateOwnerPrompt() {
+            const rawSpecs = document.getElementById('ownerRawSpecsInput').value.trim();
+            if (!rawSpecs) {
+                document.getElementById('ownerGeneratedPrompt').value = "Please paste a customer's emailed order specs into box #1 first.";
+                return;
+            }
+            const isPro = rawSpecs.toLowerCase().includes('$50') || rawSpecs.toLowerCase().includes('pro blueprint');
+            const promptBlock = `Act as a master MECP-certified car audio fabricator and system engineer. Build a complete, ready-to-deliver client blueprint PDF guide based on the customer order specs below:
+
+${rawSpecs}
+
+--- DELIVERABLE SECTIONS REQUIRED ---
+1. Curated Parts List: Exact brand/model recommendations, RMS power ratings, speaker sizes, dash kits/harnesses/LOCs, and estimated street prices staying strictly within the customer's stated hardware budget.
+2. Impedance & Wiring Diagram: Voice coil configuration (DVC/SVC), series/parallel wiring instructions, final ohm load at the amplifier, OFC power/ground wire gauge, and main ANL/Mini-ANL fuse rating.
+3. Vehicle-Specific Installation Notes: Speaker mounting depth clearances, factory amplifier/ANC bypass notes if applicable, and clean signal/power routing tips.${isPro ? `
+4. Custom Subwoofer Enclosure Blueprint (PRO TIER): Recommended enclosure type (sealed vs. ported based on their sound goal & music genres), net internal volume (cu. ft.), port area (sq. in.), port length, target tuning frequency (Hz), and exact external box cut-sheet dimensions tailored to their stated max cargo/trunk space.
+5. Amplifier Gain & Crossover Tuning Sheet (PRO TIER): Exact target AC output voltage using the DMM formula sqrt(RMS * Ohms), LPF, HPF, Subsonic filter frequencies, and electrical headroom audit (Big 3 / battery check).` : ''}`;
+
+            document.getElementById('ownerGeneratedPrompt').value = promptBlock;
+            document.getElementById('copyOwnerFeedback').classList.add('hidden');
+        }
+
+        function copyOwnerPrompt() {
+            copyTextFromElement('ownerGeneratedPrompt', 'copyOwnerBtnText', 'copyOwnerFeedback', 'Copy Prompt');
+        }
+
+        // Close Modal
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Initialize live preview on load
+        window.addEventListener('DOMContentLoaded', updateLivePreview);
+    </script>
+</body>
+</html>
